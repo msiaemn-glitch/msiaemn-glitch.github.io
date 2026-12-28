@@ -198,3 +198,5 @@ select{appearance:none;font:400 15px/1.2 Nab,Roboto,"Segoe UI",system-ui,sans-se
 .ivg{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px}.ivg div{display:flex;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(52,28,18,.7);border-radius:4px;font-size:15px}.ivg b{color:#ffd77a;font-weight:500}
 #nav button{font-size:12.3px}@container (max-width:720px){#nav button{font-size:10.8px}}
 @container (max-width:720px){#skn .tabs button,#sht button{padding:6px 4px;font-size:13px}}
+
+#emb.new::after{translate:0 3px}

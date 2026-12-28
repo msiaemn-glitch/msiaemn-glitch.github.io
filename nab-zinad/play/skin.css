@@ -134,3 +134,9 @@ button.tag.add{pointer-events:auto;min-height:0;transform:translate(-50%,-50%);p
 #sng{padding:4px 10px}#skn .top,#shop .top{gap:8px}#shop .tabs button,#skn .tabs button{padding:6px 10px;white-space:nowrap;flex:none}#sad{white-space:nowrap;font-size:14px;padding:4px 10px}#skn .tabs,#shop .tabs{overflow-x:auto;scrollbar-width:none;min-width:0}
 @container (max-width:720px){#shop .tabs button,#skn .tabs button{padding:6px 7px;font-size:14px}#snv{bottom:78px;left:12px}}
 #snv:has(b){background:linear-gradient(to right,rgba(19,8,11,.72),rgba(19,8,11,0));padding:6px 26px 6px 10px;margin-left:-10px}.od{gap:2px 11px;font-size:14px}
+
+/* who plays with him, and who is talking */
+#mts{position:absolute;left:calc(var(--mtl,132px));top:34px;display:flex;flex-direction:column;align-items:flex-start;gap:2px;max-width:min(17cqw,128px);pointer-events:none;direction:ltr;font-size:12px;line-height:1.35}#mts[hidden]{display:none}
+#mts div{display:flex;align-items:center;gap:5px;max-width:100%;padding:0 7px 0 5px;background:rgba(20,9,12,.55);color:#f3efdf;border-radius:3px;height:18px}#mts div.x{opacity:.5}#mts div.on{background:rgba(30,52,20,.78)}
+#mts i{flex:none;width:7px;height:7px;border-radius:50%}#mts b{font-weight:400;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}#mts svg{flex:none;width:13px;height:13px;fill:none;stroke:#8dff7a;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#hud.gr #mts,#hud.dd #mts{visibility:hidden}
