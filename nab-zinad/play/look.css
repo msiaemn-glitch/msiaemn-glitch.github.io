@@ -157,3 +157,4 @@ select{appearance:none;font:400 15px/1.2 Nab,Roboto,"Segoe UI",system-ui,sans-se
 .lt #hud *,.lt #ov{filter:none!important;backdrop-filter:none!important}
 #hud.dv #jpb{left:auto!important;right:30px!important;bottom:44px!important;top:auto!important;transform:none!important}#hud.dv #jmp{display:none}
 #tl span{unicode-bidi:plaintext}
+.sgh{display:flex!important;align-items:center;justify-content:space-between;background:none!important;box-shadow:none!important;border:0!important;padding:10px 4px 2px!important}.sgh b{color:var(--gold);font-size:15px}
